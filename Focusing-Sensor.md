@@ -67,7 +67,7 @@ Open IDS Peak and point towards a spectral source with strong peaks (for example
     <img src="https://github.com/user-attachments/assets/c5285ffb-3175-4c8a-b90e-5045411d8499" width="100%">
 </figure>
 
-Then turn the wheel (you should see the entire spectrum shifting) in IDS Peak. The adjustment is restricted to **half turns**, with no intermediate positions. Once you have found a good focus, tighten the small nut to secure it in place.
+Then turn the wheel (you should see the entire spectrum shifting) in IDS Peak. The adjustment is restricted to **half turns**, with no intermediate positions. Once you have found a good focus, tighten the small nut to secure it in place. Ensure that the spectral lines are as vertical as possible.
 
 ---
 
@@ -79,7 +79,7 @@ Finally, point your camera at a sharp corner and adjust the **spatial focus** to
     <img src="https://github.com/user-attachments/assets/fd63f7fd-8821-4cd8-ae6d-6be370d90327" width="40%">
 </figure>
 
-Here for example the output from IDS for the corner of a white wall and a monitor
+Here for example the output from IDS for the corner of a white wall and a monitor.
 
 <figure>
     <img src="https://github.com/user-attachments/assets/89bf76e8-def4-4d7f-a076-4320915a43f1">
